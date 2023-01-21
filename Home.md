@@ -32,7 +32,7 @@ https://github.com/erulki/hwiki/wiki/Home/_edit
 т.е делать такое условное разделение странички
 
 ### где искать остальное?
-я создала отдельный вики с руководством по issues и projects 
+я создала отдельный [вики с руководством](https://github.com/erulki/hwiki/wiki/краткое-руководство) по issues и projects 
 
 
 
